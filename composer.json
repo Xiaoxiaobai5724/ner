@@ -1,5 +1,5 @@
 {
-    "name": "xxb5724/no-email-register",
+    "name": "xxb5724/ner",
     "description": "Remove email field from registration form and skip email verification.",
     "type": "flarum-extension",
     "require": {
