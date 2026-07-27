@@ -2,8 +2,8 @@
 
 [![MIT License](https://img.shields.io/badge/license-MIT-blue.svg)](https://git.parlz.com/Xiaoxiaobai5724/ner/blob/2.x/LICENSE) [![Latest Stable Version](https://img.shields.io/packagist/v/xxb5724/ner.svg)](https://packagist.org/packages/xxb5724/ner) [![Total Downloads](https://img.shields.io/packagist/dt/xxb5724/ner.svg)](https://packagist.org/packages/xxb5724/ner)
 
-> #### Note
-This extension is not recommended unless you have special requirements, as it will break Flarum's email notification system.
+> ## Note
+> This extension is not recommended unless you have special requirements, as it will break Flarum's email notification system.
 
 A Flarum 2.0 extension. It removes the email input field from the registration form and skips email verification, allowing users to register without providing an email.
 
