@@ -1,0 +1,4 @@
+xxb5724-no-email-register:
+  admin:
+    title: "免邮箱注册"
+    description: "移除注册表单中的邮箱输入，注册后无需验证邮箱即可使用。"
